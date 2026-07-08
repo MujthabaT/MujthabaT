@@ -12,11 +12,11 @@ Building cloud applications and automating infrastructure through practical Clou
 
 ## 👨‍💻 About Me
 
-- 🎓 MCA (Cloud Computing)
-- ☁️ Interested in Cloud Engineering, DevOps, and Infrastructure Automation
-- 🐧 Strong foundation in Linux, AWS, Docker, Terraform, GitHub Actions, Python, Prometheus, and Grafana
-- 🚀 Passionate about building cloud infrastructure and automating deployments
-- 📚 Continuously building hands-on projects to strengthen practical Cloud and DevOps skills
+- MCA (Cloud Computing)
+- Interested in Cloud Engineering, DevOps, and Infrastructure Automation
+- Strong foundation in Linux, AWS, Docker, Terraform, GitHub Actions, Python, Prometheus, and Grafana
+- Passionate about building cloud infrastructure and automating deployments
+- Continuously building hands-on projects to strengthen practical Cloud and DevOps skills
 
 ---
 
@@ -30,7 +30,7 @@ Building cloud applications and automating infrastructure through practical Clou
 
 ## 🚀 Featured Projects
 
-### 🔐 FileSafe
+### FileSafe
 
 Secure file storage application built with **Flask** and **MySQL** using **AES-256-GCM** and **RSA-OAEP** hybrid encryption. Deployed on **AWS EC2** with **Docker Compose**, **Terraform**, **GitHub Actions CI/CD**, and monitored using **Prometheus** and **Grafana**.
 
@@ -44,15 +44,15 @@ Secure file storage application built with **Flask** and **MySQL** using **AES-2
 - HTTPS using Nginx and Let's Encrypt
 - Prometheus monitoring with Grafana dashboards
 
-🔗 **Repository:**  
+**Repository**  
 https://github.com/MujthabaT/FileSafe
 
-🌐 **Live Demo:**  
+**Live Demo**  
 https://file-safe.duckdns.org
 
 ---
 
-### 📅 VenueSync
+### VenueSync
 
 University venue booking system built with **Flask** and **MySQL**. Deployed on **AWS EC2** with **Docker Compose**, **Terraform**, **GitHub Actions CI/CD**, and monitored using **Prometheus** and **Grafana**.
 
@@ -67,10 +67,10 @@ University venue booking system built with **Flask** and **MySQL**. Deployed on 
 - HTTPS reverse proxy using Nginx
 - Prometheus monitoring with Grafana dashboards
 
-🔗 **Repository:**  
+**Repository**  
 https://github.com/MujthabaT/VenueSync
 
-🌐 **Live Demo:**  
+**Live Demo**  
 https://venue-sync.duckdns.org
 
 ---
@@ -82,13 +82,13 @@ https://venue-sync.duckdns.org
 
 ---
 
-## 📫 Connect With Me
+## 📫 Connect
 
-📧 **Email**  
+**Email**  
 <a href="mailto:itsmujthaba@gmail.com">itsmujthaba@gmail.com</a>
 
-💼 **LinkedIn**  
+**LinkedIn**  
 <a href="https://linkedin.com/in/mujthabat">linkedin.com/in/mujthabat</a>
 
-💻 **GitHub**  
+**GitHub**  
 <a href="https://github.com/MujthabaT">github.com/MujthabaT</a>
