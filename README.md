@@ -1,5 +1,5 @@
 
-# Hi 👋, I'm Mujthaba
+# Hi , I'm Mujthaba
 
 **Cloud Computing • DevOps • Linux • AWS • Jenkins • Terraform • Docker**
 
@@ -7,7 +7,7 @@ Building cloud applications and automating infrastructure through practical Clou
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 - MCA (Cloud Computing)
 - Interested in Cloud Engineering, DevOps, and Infrastructure Automation
@@ -17,13 +17,13 @@ Building cloud applications and automating infrastructure through practical Clou
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ![Tech Stack](https://skillicons.dev/icons?i=linux,aws,docker,terraform,jenkins,git,python,flask,mysql,nginx,gcp,bash&perline=6)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### FileSafe
 
@@ -62,14 +62,14 @@ University venue booking system developed using **Python**, **Flask**, and **MyS
 
 ---
 
-## 📜 Certifications
+## Certifications
 
 - Google Cloud Engineering Certificate — Google
 - Cloud Computing — NPTEL
 
 ---
 
-## 📫 Connect
+## Connect
 
 - **Email:** [itsmujthaba@gmail.com](mailto:itsmujthaba@gmail.com)
 - **LinkedIn:** [linkedin.com/in/mujthabat](https://linkedin.com/in/mujthabat)
