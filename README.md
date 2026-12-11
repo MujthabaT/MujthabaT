@@ -1,8 +1,9 @@
+
 # Hi 👋, I'm Mujthaba
 
-\<p align="center"> \<b>Cloud Computing • DevOps • Linux • AWS • Jenkins • Terraform • Docker\</b> \</p>
+**Cloud Computing • DevOps • Linux • AWS • Jenkins • Terraform • Docker**
 
-\<p align="center"> Building cloud applications and automating infrastructure through practical Cloud and DevOps projects. \</p>
+Building cloud applications and automating infrastructure through practical Cloud and DevOps projects.
 
 ---
 
@@ -18,7 +19,7 @@
 
 ## 🛠️ Tech Stack
 
-\<p align="center"> \<img src="[https://skillicons.dev/icons?i=linux,aws,docker,terraform,jenkins,git,python,flask,mysql,nginx,gcp,bash&perline=6](https://skillicons.dev/icons?i=linux,aws,docker,terraform,jenkins,git,python,flask,mysql,nginx,gcp,bash\&perline=6)" /> \</p>
+![Tech Stack](https://skillicons.dev/icons?i=linux,aws,docker,terraform,jenkins,git,python,flask,mysql,nginx,gcp,bash&perline=6)
 
 ---
 
@@ -39,11 +40,9 @@ Secure file storage application built with **Flask** and **MySQL**, using **AES-
 - HTTPS reverse proxy using Nginx and Let's Encrypt
 - Prometheus monitoring with Grafana dashboards
 
-**Repository**
-[https://github.com/MujthabaT/FileSafe](https://github.com/MujthabaT/FileSafe)
+**Repository:** [FileSafe](https://github.com/MujthabaT/FileSafe)
 
-**Live Demo**
-[https://mujthaba.in](https://mujthaba.in)
+**Live Demo:** [mujthaba.in](https://mujthaba.in)
 
 ---
 
@@ -59,11 +58,7 @@ University venue booking system developed using **Python**, **Flask**, and **MyS
 - Normalized MySQL database design with foreign key constraints
 - Double-booking prevention through database-level query logic
 
-**Repository**
-[https://github.com/MujthabaT/VenueSync](https://github.com/MujthabaT/VenueSync)
-
-**Live Demo**
-[https://venue-sync.duckdns.org](https://venue-sync.duckdns.org)
+**Repository:** [VenueSync](https://github.com/MujthabaT/VenueSync)
 
 ---
 
@@ -76,11 +71,6 @@ University venue booking system developed using **Python**, **Flask**, and **MyS
 
 ## 📫 Connect
 
-**Email**
-\<a href="mailto\:itsmujthaba\@gmail.com">[itsmujthaba@gmail.com](mailto\:itsmujthaba@gmail.com)\</a>
-
-**LinkedIn**
-\<a href="[https://linkedin.com/in/mujthabat](https://linkedin.com/in/mujthabat)">linkedin.com/in/mujthabat\</a>
-
-**GitHub**
-\<a href="[https://github.com/MujthabaT](https://github.com/MujthabaT)">github.com/MujthabaT\</a>
+- **Email:** [itsmujthaba@gmail.com](mailto:itsmujthaba@gmail.com)
+- **LinkedIn:** [linkedin.com/in/mujthabat](https://linkedin.com/in/mujthabat)
+- **GitHub:** [github.com/MujthabaT](https://github.com/MujthabaT)
